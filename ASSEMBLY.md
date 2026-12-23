@@ -23,7 +23,7 @@ subsystem rationale and specs live in `docs/`; all canonical numbers live in
 - `docs/03-drivetrain-and-axle.md` — Motor, jackshaft, axle, bearings
 - `docs/04-brakes-and-safety.md` — Brake, E-stop, breaker, pre-charge, PPE
 - `docs/05-electrical-and-telemetry.md` — Battery, lighting, MCU, CYD
-- `docs/06-bom-and-pre-drive-checklist.md` — BOM (checklist moved to `instructions/05`)
+- `docs/06-bill-of-materials.md` — BOM (checklist moved to `instructions/05`)
 
 ## 3D print quick reference
 
