@@ -21,14 +21,14 @@ Built from locally sourced 25 × 25 × 2 mm mild-steel square tubing, 4.00-8 aut
 
 ## Documentation
 
-- [Canonical Spec](docs/00-spec.md) — **Single source of truth for all numbers**
+- [Canonical Spec](docs/00-spec.md)
 - [Overview & Specs](docs/01-overview.md)
 - [Chassis & Steering](docs/02-chassis-and-steering.md)
 - [Drivetrain & Axle](docs/03-drivetrain-and-axle.md)
 - [Brakes & Safety](docs/04-brakes-and-safety.md)
 - [Electrical & Telemetry](docs/05-electrical-and-telemetry.md)
 - [BOM](docs/06-bill-of-materials.md)
-- [Assembly Index](ASSEMBLY.md) — links into `instructions/`
+- [Assembly Index](ASSEMBLY.md)
 - [Stage 00 — Prep, Print, Cut](instructions/00-prep-print-and-cut.md)
 - [Stage 01 — Frame & Steering](instructions/01-frame-and-steering.md)
 - [Stage 02 — Axle, Brakes, Drive](instructions/02-axle-brakes-and-drive.md)
