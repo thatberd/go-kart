@@ -26,7 +26,7 @@ All wire gauges, fuses, grounding, and relay wiring defer to `docs/00-spec.md` �
 
 ### 5. Displayed Metrics
 - **Speed (km/h):** A3144 Hall-effect sensor reading **4–6 magnets** mounted on the rear axle hub/sprocket carrier (away from brake rotor heat and metallic dust). Air gap 1–3 mm.
-- **Motor RPM:** Calculated from wheel pulse frequency multiplied by the total two-stage chain ratio.
+- **Motor RPM:** Calculated from wheel pulse frequency multiplied by the total two-stage chain ratio (~4.5:1); update this scaling in the not-yet-written firmware.
 - **Battery Voltage (V) & Sag:** Calibrated resistor voltage divider (0–3.3V ADC input with Zener protection) + moving average filter. *(Note: LiFePO4 voltage stays flat between 20% and 80% SOC, so raw voltage is shown directly unless an external shunt/coulomb counter is added.)*
 - **Gear Indicator (R / N / D):** 3-position ON-OFF-ON DPDT toggle switch that physically locks out throttle power in Neutral (`N`).
 

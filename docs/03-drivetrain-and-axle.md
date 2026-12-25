@@ -12,8 +12,8 @@ All dimensions, tolerances, torque values, and methods defer to `docs/00-spec.md
 ### 2. Two-Stage #428 Jackshaft Transmission
 Instead of connecting the motor straight to a huge 48T rear sprocket (which would hang *below* the tyre radius and smash into speed bumps), the build uses an intermediate **20 mm jackshaft** on two pillow-block bearings:
 - **Stage 1 (Primary):** 11T motor sprocket → 24T jackshaft input sprocket (**~2.18:1**)
-- **Stage 2 (Secondary):** 12T jackshaft output sprocket → 28T–30T rear axle sprocket (**~2.33:1 to 2.50:1**)
-- **Total reduction:** **~1:5.1 to 1:5.5**
+- **Stage 2 (Secondary):** 12T jackshaft output sprocket → 25T rear axle sprocket (**~2.08:1**)
+- **Total reduction:** **~1:4.5**
 - **What it does:**
   1. Keeps the rear axle sprocket **much smaller** so it stays well clear of the asphalt and speed bumps.
   2. Gives punchier launch torque so the motor and controller pull fewer amps off the line and run cooler.

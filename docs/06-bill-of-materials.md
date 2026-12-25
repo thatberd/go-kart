@@ -14,7 +14,7 @@ Canonical numbers live in `docs/00-spec.md`. The pre-drive checklist has moved t
 | Wheels | 4.00-8 4-lug steel rims | 4 | Auto-rickshaw rims, cleaned/coated |
 | Drivetrain | 48V 2000W BLDC motor + controller | 1 kit | Hall-effect foot throttle + reverse wire |
 | Drivetrain | 48V 30Ah LiFePO4 + BMS | 1 | 80A+ cont. / 120A peak, charger |
-| Drivetrain | #428 chain + 20 mm jackshaft + sprockets | 1 set | 11T→24T, 12T→28–30T (~1:5.1–1:5.5) |
+| Drivetrain | #428 chain + 20 mm jackshaft + sprockets | 1 set | 11T→24T, 12T→25T (~1:4.5) |
 | Rear Axle | 30 mm keyed EN-8 shaft + UCP206 + collars + hubs | 1 set | ~950–1,000 mm |
 | Brakes | Rear foot hydraulic disc kit (180–220 mm) | 1 | Master cylinder, floating caliper, braided line, DOT 3/4 |
 | Lighting | 48V-to-12V 10A DC-DC + 10A fuse | 1 each | After main breaker |

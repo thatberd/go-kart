@@ -20,7 +20,7 @@ Numbers defer to `docs/00-spec.md`. Torque table §4, chain/brake method §6.
 ## 2.3 Two-stage #428 jackshaft assembly
 
 1. Measure and cut `JACKSHAFT-HANGER-L/R` to fit. Mount parallel to the 30 mm axle within ±0.5 mm over their length.
-2. Fit `JACKSHAFT` (20 mm keyed) with Stage 1: 11T motor → 24T jackshaft input (~2.18:1); Stage 2: 12T jackshaft output → 28T–30T rear axle (~2.33–2.50:1). Total ~1:5.1–1:5.5.
+2. Fit `JACKSHAFT` (20 mm keyed) with Stage 1: 11T motor → 24T jackshaft input (~2.18:1); Stage 2: 12T jackshaft output → 25T rear axle (~2.08:1). Total ~1:4.5.
 3. Sight sprocket faces with a straightedge — runout ≤1.0 mm (dial indicator on face, or feeler gauge against straightedge). Adjust sprocket position or shim hangers.
 4. Fit both #428 chains with master clips oriented to rotation (closed end faces travel direction). Adjust tension via slotted plates to 10–15 mm mid-span deflection at ~20 N thumb pressure. Tighten all bolts (sprocket carrier 25–35 N·m, nyloc).
 

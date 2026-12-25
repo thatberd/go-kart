@@ -23,7 +23,7 @@
 
 ## 4.3 Known limitations (V2 candidates)
 
-- Rear-only brake: long stopping distance at 44–48 km/h. Don't skip low-speed brake tests.
+- Rear-only brake: long stopping distance at 50 km/h. Don't skip low-speed brake tests.
 - Voltage-based SOC is flat between 20–80% on LiFePO4; add a shunt/coulomb counter for real SOC.
 - No suspension; 6-ply tyres are stiff and low-grip — steering and brake tuning are conservative by design.
 - `WHEEL-CORE-PLATE` is MS steel; aluminium would save ~130 g but threads strip easily.

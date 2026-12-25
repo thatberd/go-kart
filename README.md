@@ -14,10 +14,10 @@ Built from locally sourced 25 × 25 × 2 mm mild-steel square tubing, 4.00-8 aut
 | --- | --- |
 | **Chassis & Steering** | Triangulated 25 × 25 × 2 mm MS ladder frame, side nerf bars, rear bumper, kingpin front beam (Ackermann + 10° positive caster) |
 | **Wheels & Tyres** | 4× 4.00-8 6-ply pneumatic tyres (~400 mm OD) on 8-inch 4-lug steel rims |
-| **Powertrain & Drive** | 48V 2000W BLDC motor (~3,000 RPM) + 48V 30Ah LiFePO4 (80A+ cont. / 120A peak BMS) + two-stage #428 jackshaft (~1:5.1–1:5.5) |
+| **Powertrain & Drive** | 48V 2000W BLDC motor (~3,000 RPM) + 48V 30Ah LiFePO4 (80A+ cont. / 120A peak BMS) + two-stage #428 jackshaft (~1:4.5) |
 | **Axle & Brakes** | 30 mm keyed EN-8 live axle (UCP206 + split-clamp collars) + single rear hydraulic disc brake (180–220 mm) |
 | **Lighting & Cockpit** | 48V-to-12V 10A isolated buck + F1 brake light; 3D-printed wheel (3 mm core) + ESP32 CYD over 4-core UART cable |
-| **Targets** | 44–48 km/h top speed, ~55–70 kg curb weight (without driver) |
+| **Targets** | ~50 km/h top speed, ~55–70 kg curb weight (without driver) |
 
 ## Documentation
 

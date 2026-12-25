@@ -78,6 +78,9 @@ Grounding: two `GROUND-BOSS` plates (4 mm, 30 × 30, bare metal, masked before p
 
 ## 6. Chain, brake, and drivetrain method
 
+- **Drivetrain ratios:** Stage 1 11T → 24T (~2.18:1); Stage 2 12T → 25T (~2.08:1); total reduction ~4.5:1.
+- **Top-speed target:** 50 km/h.
+- **Open item:** Confirm motor loaded RPM. If ~3,000 RPM is no-load and loaded RPM is ~2,750, reassess gearing; 11T → 24T with 12T → 23T gives ~4.18:1 (~4.2:1).
 - **Chain tension:** 10–15 mm mid-span deflection measured with ~20 N thumb pressure.
 - **Sprocket runout:** ≤1.0 mm, checked with dial indicator on sprocket face or feeler gauge against a straightedge.
 - **Brake pedal ratio:** 4:1–6:1. Fluid: DOT 3/4. Bleed caliper farthest first, then master.

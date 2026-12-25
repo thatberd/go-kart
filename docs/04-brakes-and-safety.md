@@ -20,3 +20,5 @@
 ### 5. Safety Philosophy (Open Kart — No Cage, No Belt)
 - **Never** fit a seatbelt without a full triangulated roll cage. On an open kart, a lap belt traps the driver underneath the frame during a tip-over.
 - **Required PPE:** Full-face helmet, gloves, knee pads, elbow pads, and closed-toe shoes.
+
+**Open item:** Rerun the brake calculation at 50 km/h. Kinetic energy is ~29% higher at 50 km/h than at 44 km/h; no brake calculation is currently documented.
